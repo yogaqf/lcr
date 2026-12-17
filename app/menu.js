@@ -369,7 +369,7 @@ const beverage = [
             name: "Zalfa",
             category: "Food",
             price: 9917,
-            image: "",
+            image:
             description: "Steamed white rice.",
       },  
 ]
