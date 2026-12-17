@@ -363,7 +363,17 @@ const side = [
       },
 ];
 
-const beverage = []
+const beverage = [
+ {
+            id: 36,
+            name: "Zalfa",
+            category: "Food",
+            price: 9917,
+            image: "",
+            description: "Steamed white rice.",
+      },  
+]
+
 
 export { appetizer, oriental, indonesian, local, sahid, western, snack, sweet, side, beverage };
 
