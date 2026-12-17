@@ -367,7 +367,7 @@ const beverage = [
  {
             id: 36,
             name: "Zalfa",
-            category: "Food",
+            category: "Beverage",
             price: 9917,
             description: "Steamed white rice.",
       },  
