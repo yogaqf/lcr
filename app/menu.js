@@ -3,7 +3,7 @@ const appetizer = [
             id: 1,
             name: "Tropical Fruit Salad",
             category: "Food",
-            price: 23140,
+            price: 27890,
             image: "/menu/APPETIZER/TROPICAL SALAD.jpg",
             description: "Fresh tropical fruit salad with pineapple, mango, kiwi, and coconut milk served with a honey-lime dressing.",
             rating: 4
@@ -363,15 +363,7 @@ const side = [
       },
 ];
 
-const beverage = [
- {
-            id: 36,
-            name: "Zalfa",
-            category: "Beverage",
-            price: 9917,
-            description: "Steamed white rice.",
-      },  
-]
+const beverage = []
 
 
 export { appetizer, oriental, indonesian, local, sahid, western, snack, sweet, side, beverage };
